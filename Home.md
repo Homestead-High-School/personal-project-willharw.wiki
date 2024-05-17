@@ -4,7 +4,7 @@
 |Week|Demonstrated Learning|Practice Exams|
 |-|-|-|
 |1|Week 1 - making a pop up and getting yfinance data|[Combobox source](https://pythonassets.com/posts/drop-down-list-combobox-in-tk-tkinter/)|
-|2|Week 2 - making stock data graphs|[Finding times](https://stackoverflow.com/questions/415511/how-do-i-get-the-current-time-in-python) // |
+|2|Week 2 - making stock data graphs|[Finding times](https://stackoverflow.com/questions/415511/how-do-i-get-the-current-time-in-python) // [File IO](https://www.w3schools.com/python/python_file_handling.asp)|
 
 |Day|Summary|
 |-|-|
